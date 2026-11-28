@@ -1,22 +1,190 @@
-# 👋 About Me
+<h2 data-importer="text" align="left">Hi 👋! My name is Adri Katyayan and I'm a Software Engineer and M.S. Computer Science student at Stony Brook University, New York.</h2>
 
-MS Computer Science @ Stony Brook | Backend · Voice Agents · Applied AI/ML | Open to new grad roles (May 2027)
+###
 
-🔭 MTS Intern @ DevRev --> shipped production features for Kilmer (DevRev's AI negotiation-advisor agent): real-time STT via Deepgram, full voice-agent mode, LLM guardrail auditing at scale, and agentic UX state machines
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/ad-kat/ad-kat/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/ad-kat/ad-kat/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+</div>
 
-🤝 Open to collaborating on backend systems, data engineering pipelines, or applied ML/NLP projects
+###
 
-💬 Ask me about Python, voice agent pipelines, TCP congestion control, clinical NLP, or Rust
+<p align="left">Programming Languages</p>
 
-⚡ 5 published papers on AI in healthcare before finishing undergrad; CITI-certified for human subjects and clinical data research
+###
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%23A8C8E8.svg?logo=linkedin&logoColor=4a4a4a)](https://linkedin.com/in/adri-katyayan-21a0b2222) [![Portfolio](https://img.shields.io/badge/Portfolio-%23C8E8C8.svg?logo=githubpages&logoColor=4a4a4a)](https://ad-kat.github.io) [![email](https://img.shields.io/badge/Email-%23F2A8A8?logo=gmail&logoColor=4a4a4a)](mailto:adri.katyayan@stonybrook.edu)
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="30" alt="rust logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/amazondocumentdb" height="30" alt="sql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="30" alt="kotlin logo" />
+</div>
 
-## 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23B8E0B8.svg?style=for-the-badge&logo=csharp&logoColor=4a4a4a) ![C++](https://img.shields.io/badge/c++-%23A8C8E8.svg?style=for-the-badge&logo=c%2B%2B&logoColor=4a4a4a) ![CSS3](https://img.shields.io/badge/css3-%23B8D4F0.svg?style=for-the-badge&logo=css3&logoColor=4a4a4a) ![HTML5](https://img.shields.io/badge/html5-%23F2C4A8.svg?style=for-the-badge&logo=html5&logoColor=4a4a4a) ![Rust](https://img.shields.io/badge/rust-%23D4C5E2.svg?style=for-the-badge&logo=rust&logoColor=4a4a4a) ![Java](https://img.shields.io/badge/java-%23F2D9A8.svg?style=for-the-badge&logo=openjdk&logoColor=4a4a4a) ![JavaScript](https://img.shields.io/badge/javascript-%23F2EAA8.svg?style=for-the-badge&logo=javascript&logoColor=4a4a4a) ![TypeScript](https://img.shields.io/badge/typescript-%23C8D8F0.svg?style=for-the-badge&logo=typescript&logoColor=4a4a4a) ![Kotlin](https://img.shields.io/badge/kotlin-%23D4C8E8.svg?style=for-the-badge&logo=kotlin&logoColor=4a4a4a) ![Python](https://img.shields.io/badge/python-%23B8D4F0.svg?style=for-the-badge&logo=python&logoColor=4a4a4a) ![SQL](https://img.shields.io/badge/sql-%23C5E0C5.svg?style=for-the-badge&logo=postgresql&logoColor=4a4a4a)
-![FastAPI](https://img.shields.io/badge/FastAPI-%23A8D8D8.svg?style=for-the-badge&logo=fastapi&logoColor=4a4a4a) ![Flask](https://img.shields.io/badge/flask-%23D4C5E2.svg?style=for-the-badge&logo=flask&logoColor=4a4a4a) ![React](https://img.shields.io/badge/react-%23A8D4F0.svg?style=for-the-badge&logo=react&logoColor=4a4a4a) ![Next.js](https://img.shields.io/badge/next.js-%23C8C8C8.svg?style=for-the-badge&logo=nextdotjs&logoColor=4a4a4a) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%23A8D8E8.svg?style=for-the-badge&logo=tailwind-css&logoColor=4a4a4a) ![Pandas](https://img.shields.io/badge/pandas-%23B8C8E8.svg?style=for-the-badge&logo=pandas&logoColor=4a4a4a) ![NumPy](https://img.shields.io/badge/numpy-%23A8D4D4.svg?style=for-the-badge&logo=numpy&logoColor=4a4a4a) ![Matplotlib](https://img.shields.io/badge/matplotlib-%23F2D9C4.svg?style=for-the-badge&logo=python&logoColor=4a4a4a) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F2CFA8.svg?style=for-the-badge&logo=scikit-learn&logoColor=4a4a4a) ![PyTorch](https://img.shields.io/badge/PyTorch-%23F2B8A8.svg?style=for-the-badge&logo=PyTorch&logoColor=4a4a4a) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23F2D4A8.svg?style=for-the-badge&logo=TensorFlow&logoColor=4a4a4a) ![HuggingFace](https://img.shields.io/badge/HuggingFace-%23F2E8A8.svg?style=for-the-badge&logo=huggingface&logoColor=4a4a4a)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23B8D4C8.svg?style=for-the-badge&logo=postgresql&logoColor=4a4a4a) ![MySQL](https://img.shields.io/badge/mysql-%23A8C8E8.svg?style=for-the-badge&logo=mysql&logoColor=4a4a4a) ![SQLite](https://img.shields.io/badge/sqlite-%23C8D8E8.svg?style=for-the-badge&logo=sqlite&logoColor=4a4a4a) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-%23E8C4C4.svg?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=4a4a4a)
-![AWS](https://img.shields.io/badge/AWS-%23F2DFA8.svg?style=for-the-badge&logo=amazon-aws&logoColor=4a4a4a) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%23A8C4F2.svg?style=for-the-badge&logo=google-cloud&logoColor=4a4a4a) ![Docker](https://img.shields.io/badge/docker-%23A8D8F2.svg?style=for-the-badge&logo=docker&logoColor=4a4a4a) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23B8C8F2.svg?style=for-the-badge&logo=kubernetes&logoColor=4a4a4a) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%23C4C8F2.svg?style=for-the-badge&logo=githubactions&logoColor=4a4a4a) ![Git](https://img.shields.io/badge/git-%23F2C4B8.svg?style=for-the-badge&logo=git&logoColor=4a4a4a) ![GitHub](https://img.shields.io/badge/github-%23D4C8E8.svg?style=for-the-badge&logo=github&logoColor=4a4a4a) ![CMake](https://img.shields.io/badge/cmake-%23A8D4D8.svg?style=for-the-badge&logo=cmake&logoColor=4a4a4a) ![Postman](https://img.shields.io/badge/Postman-%23F2C4A8.svg?style=for-the-badge&logo=postman&logoColor=4a4a4a) ![Gunicorn](https://img.shields.io/badge/gunicorn-%23B8E0B8.svg?style=for-the-badge&logo=gunicorn&logoColor=4a4a4a)
+###
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="left">Backend & APIs</p>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="fastapi logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="30" alt="asp.net logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grpc/grpc-original.svg" height="30" alt="grpc logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="30" alt="sqlalchemy logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/temporal" height="30" alt="temporal logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/langgraph" height="30" alt="langgraph logo" />
+</div>
+
+<p align="left">REST APIs | WebSockets</p>
+
+###
+
+<p align="left">Databases</p>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="sqlite logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="30" alt="microsoft sql server logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/neon" height="30" alt="neondb logo" />
+</div>
+
+<p align="left">SQL | Database Indexing | Data Modeling</p>
+
+###
+
+<p align="left">Systems Engineering</p>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="bash logo" />
+</div>
+
+<p align="left">
+  TCP/IP | Multithreading | Concurrency | Shell Scripting | Performance Optimization
+</p>
+
+###
+
+<p align="left">Cloud & DevOps</p>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="30" alt="aws logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" height="30" alt="kubernetes logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="30" alt="github actions logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="30" alt="prometheus logo" />
+</div>
+
+<p align="left">
+  AWS (EC2, S3, RDS, Bedrock) | Docker Compose | CI/CD | Kubernetes (Basic)
+</p>
+
+###
+
+<p align="left">Frontend Development</p>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="30" alt="vite logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="tailwindcss logo" />
+</div>
+
+###
+
+<p align="left">Testing & Developer Tools</p>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" height="30" alt="pytest logo" />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/googletest" height="30" alt="googletest logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" height="30" alt="junit logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" height="30" alt="vitest logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" height="30" alt="maven logo" />
+</div>
+
+###
+
+<p align="left">Software Engineering Fundamentals</p>
+
+###
+
+<p align="left">
+  Data Structures & Algorithms | System Design | Object-Oriented Design | Distributed Systems | Design Patterns
+</p>
+
+###
+###
+
+<div data-importer="socials" align="left">
+  <a href="adkatyayan@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+  </a>
+  <a href="https://linkedin.com/in/adri-katyayan" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  </a>
+</div>
+
+###
+
+<br clear="both">
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/ad-kat/ad-kat/snake-output/snake.svg" alt="Snake animation" />
+
+###
